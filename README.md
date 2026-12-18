@@ -1,2 +1,0 @@
-# bankmayapada
-Ya
